@@ -38,9 +38,31 @@
       "type": "array",
       "description": "Kinds of records, best first.",
       "items": { "$ref": "#/$defs/record" }
+    },
+    "archives": {
+      "type": "array",
+      "description": "Archives putting registers online, by region (French départements).",
+      "items": { "$ref": "#/$defs/archives" }
     }
   },
   "$defs": {
+    "archives": {
+      "type": "object",
+      "required": ["region", "url"],
+      "additionalProperties": false,
+      "properties": {
+        "region": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "Names of the region found in places, compared without case or accents."
+        },
+        "url": { "type": "string", "format": "uri", "description": "Page listing the registers of the region, often a search form." },
+        "search": {
+          "type": "string",
+          "description": "Address of the registers of one town, with variables: {town}, {TOWN} (capitals without accents), {town_inverted} (the article after the name: “Celle-sous-Chantemerle (La)”), {from} and {to} (years)."
+        }
+      }
+    },
     "goal": { "enum": ["birth", "marriage", "death", "parents"] },
     "record": {
       "type": "object",
