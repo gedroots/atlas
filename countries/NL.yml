@@ -27,3 +27,9 @@ records:
     goals: [death]
     from: 1806
     extends_by: 2
+# Open Archives indexes the registers of the Dutch archives, with their scans when online; years
+# go in the name field (checked 2026-12-04).
+archives:
+  - url: https://www.openarchieven.nl/
+    search: "https://www.openarchieven.nl/search.php?name=*%20{from}-{to}&eventplace={town}"
+    records: [civil_registration, church_registers, population_registers]

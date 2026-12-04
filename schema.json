@@ -41,20 +41,25 @@
     },
     "archives": {
       "type": "array",
-      "description": "Archives putting registers online, by region (French départements).",
+      "description": "Archives putting registers online: for the whole country, or by region (French départements).",
       "items": { "$ref": "#/$defs/archives" }
     }
   },
   "$defs": {
     "archives": {
       "type": "object",
-      "required": ["region", "url"],
+      "required": ["url"],
       "additionalProperties": false,
       "properties": {
         "region": {
           "type": "array",
           "items": { "type": "string" },
-          "description": "Names of the region found in places, compared without case or accents."
+          "description": "Names of the region found in places, compared without case or accents. Absent: the whole country."
+        },
+        "records": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/record/properties/type" },
+          "description": "Kinds of records they hold. Absent: all."
         },
         "url": { "type": "string", "format": "uri", "description": "Page listing the registers of the region, often a search form." },
         "search": {

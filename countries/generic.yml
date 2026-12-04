@@ -17,3 +17,12 @@ records:
     goals: [death, parents]
   - type: probate
     goals: [death]
+# National archives of countries without a file, by the country's names (checked 2026-12-04).
+archives:
+  - region: [Norge, Norvège, Norway]
+    url: https://www.digitalarkivet.no/en/search/sources
+    search: "https://www.digitalarkivet.no/en/search/sources?s={town}&from={from}&to={to}&sc%5B%5D=kb"
+    records: [church_registers, civil_registration]
+  - region: [Sverige, Suède, Sweden]
+    url: https://sok.riksarkivet.se/kyrkoarkiv
+    records: [church_registers, civil_registration]

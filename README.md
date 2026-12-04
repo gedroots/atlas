@@ -47,7 +47,7 @@ records:
 | `names` | Names of the country found in places, in any language, compared without case or accents. A name belongs to one country only. |
 | `marriage_age` | Minimum age at marriage, by period: `from` (included), `until` (excluded), `male`, `female`. The first period containing the year applies. |
 | `records` | Kinds of records, best first. |
-| `archives` | Archives putting registers online, by region (French départements). |
+| `archives` | Archives putting registers online: for the whole country, or by region (French départements). In `generic.yml`, a country without a file goes in `region` by its names. |
 
 A record:
 
@@ -72,7 +72,8 @@ Archives of a region:
 
 | Field | Meaning |
 | --- | --- |
-| `region` | Names of the region found in places (`[Haute-Loire]`), compared without case or accents. |
+| `region` | Names of the region found in places (`[Haute-Loire]`), compared without case or accents. Absent: the whole country. |
+| `records` | Kinds of records they hold (same values as a record's `type`). Absent: all. |
 | `url` | Page listing the registers of the region, often a search form. |
 | `search` | Address of the registers of one town, when the site takes it in its address. Variables: `{town}`, `{TOWN}` (capitals without accents), `{town_inverted}` (the article after the name: `Celle-sous-Chantemerle (La)`), `{from}` and `{to}` (years). Check it by hand on a few towns. |
 

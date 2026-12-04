@@ -27,3 +27,7 @@ records:
   - type: church_registers
     local_name: registri parrocchiali
     goals: [birth, marriage, death, parents]
+# Civil registers of the State Archives on the Antenati portal.
+archives:
+  - url: https://antenati.cultura.gov.it/
+    records: [civil_registration]
