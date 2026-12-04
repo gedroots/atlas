@@ -30,3 +30,7 @@ records:
     sex: male
     born: [1847, 1921]
     offset: 20
+# Civil registers of French Algeria at the Archives nationales d'outre-mer.
+archives:
+  - url: https://recherche-anom.culture.gouv.fr/
+    records: [civil_registration]

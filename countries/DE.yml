@@ -17,3 +17,8 @@ records:
   - type: church_registers
     local_name: Kirchenbücher
     goals: [birth, marriage, death, parents]
+# Catholic parish registers of the dioceses on Matricula; civil registers stay with each
+# Standesamt or municipal archive.
+archives:
+  - url: https://data.matricula-online.eu/de/deutschland/
+    records: [church_registers]

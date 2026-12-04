@@ -51,3 +51,211 @@ records:
     sex: male
     born: [1847, 1921]
     offset: 20
+
+# Departmental archives, where the parish and civil registers are online: the archives' sites
+# come from Wikidata (P856, CC0); `search` addresses were checked by hand (2026-12-04).
+archives:
+  - region: [Ain]
+    url: https://www.archives.ain.fr/
+  - region: [Aisne]
+    url: https://archives.aisne.fr
+  - region: [Allier]
+    url: http://archives.allier.fr/
+  - region: [Alpes-Maritimes]
+    url: https://www.archives06.fr
+  - region: [Alpes-de-Haute-Provence]
+    url: http://www.archives04.fr/
+  - region: [Ardennes]
+    url: http://archives.cg08.fr
+  - region: [Ardèche]
+    url: http://archives.ardeche.fr
+  - region: [Ariège]
+    url: http://archives.ariege.fr/
+  - region: [Aube]
+    url: https://www.archives-aube.fr/r/298/tout-l-etat-civil/
+  - region: [Aude]
+    url: https://archivesdepartementales.aude.fr/
+  - region: [Aveyron]
+    url: http://archives.aveyron.fr
+  - region: [Bas-Rhin]
+    url: https://archives.bas-rhin.fr/
+  - region: [Bouches-du-Rhône]
+    url: http://www.archives13.fr
+  - region: [Calvados]
+    url: https://archives.calvados.fr
+  - region: [Cantal]
+    url: http://archives.cantal.fr/
+  - region: [Charente]
+    url: https://archives.lacharente.fr/
+  - region: [Charente-Maritime]
+    url: https://archives.charente-maritime.fr
+  - region: [Cher]
+    url: http://www.archives18.fr
+  - region: [Corrèze]
+    url: https://www.archives.correze.fr
+  - region: [Corse-du-Sud]
+    url: http://archives.corsedusud.fr/Internet_THOT/
+  - region: [Creuse]
+    url: http://archives.creuse.fr
+  - region: [Côte-d'Or]
+    url: https://archives.cotedor.fr
+  - region: [Côtes-d'Armor]
+    url: http://archives.cotesdarmor.fr
+  - region: [Deux-Sèvres]
+    url: https://archives-deux-sevres-vienne.fr/
+  - region: [Dordogne]
+    url: http://archives-num.dordogne.fr
+  - region: [Doubs]
+    url: http://archives.doubs.fr/
+  - region: [Drôme]
+    url: http://archives.ladrome.fr/
+  - region: [Essonne]
+    url: http://archives.essonne.fr/
+  - region: [Eure]
+    url: http://archives.eure.fr
+  - region: [Eure-et-Loir]
+    url: https://archives28.fr/
+  - region: [Finistère]
+    url: https://archives.finistere.fr
+  - region: [Gard]
+    url: http://archives.gard.fr
+  - region: [Gers]
+    url: http://www.archives32.fr/
+  - region: [Gironde]
+    url: http://archives.gironde.fr
+  - region: [Guadeloupe]
+    url: http://www.archivesguadeloupe.fr/
+  - region: [Guyane]
+    url: http://archives.ctguyane.fr
+  - region: [Haut-Rhin]
+    url: https://archives68.alsace.eu/
+  - region: [Haute-Corse]
+    url: http://www.haute-corse.fr/site/index.php?page=archives-departementales
+  - region: [Haute-Garonne]
+    url: http://archives.haute-garonne.fr
+  - region: [Haute-Loire]
+    url: http://www.archives43.fr/
+  - region: [Haute-Marne]
+    url: https://archives.haute-marne.fr/
+  - region: [Haute-Savoie]
+    url: http://archives.hautesavoie.fr/
+  - region: [Haute-Saône]
+    url: http://archives.haute-saone.fr
+  - region: [Haute-Vienne]
+    url: http://archives.haute-vienne.fr
+  - region: [Hautes-Alpes]
+    url: https://archives.hautes-alpes.fr/
+  - region: [Hautes-Pyrénées]
+    url: http://www.archivesenligne65.fr/
+  - region: [Hauts-de-Seine]
+    url: http://archives.hauts-de-seine.fr
+  - region: [Hérault]
+    url: http://archives-pierresvives.herault.fr/
+  - region: [Ille-et-Vilaine]
+    url: http://archives.ille-et-vilaine.fr/
+  - region: [Indre]
+    url: http://www.archives36.fr/
+  - region: [Indre-et-Loire]
+    url: https://archives.touraine.fr
+  - region: [Isère]
+    url: https://archives.isere.fr/
+  - region: [Jura]
+    url: https://archives39.fr/
+  - region: [Landes]
+    url: https://www.archives.landes.fr/
+  - region: [Loir-et-Cher]
+    url: http://www.culture41.fr/Archives-departementales
+  - region: [Loire]
+    url: https://archives.loire.fr/
+  - region: [Loire-Atlantique]
+    url: http://archives.loire-atlantique.fr
+  - region: [Loiret]
+    url: http://www.archives-loiret.fr
+  - region: [Lot]
+    url: http://archives.lot.fr
+  - region: [Lot-et-Garonne]
+    url: https://archivesdepartementales.lotetgaronne.fr
+  - region: [Lozère]
+    url: http://archives.lozere.fr/
+  - region: [Maine-et-Loire]
+    url: https://archives.maine-et-loire.fr
+  - region: [Manche]
+    url: http://archives.manche.fr/
+  - region: [Marne]
+    url: https://archives.marne.fr/search/form/6977c5eb-072c-470c-8dfa-6d6488a2d71e
+    search: "https://archives.marne.fr/search/results?formUuid=6977c5eb-072c-470c-8dfa-6d6488a2d71e&sort=date_asc&mode=list&0-controlledAccessGeographicName={town_inverted}%20(Marne%2C%20France)"
+  - region: [Martinique]
+    url: http://www.patrimoines-martinique.org/
+  - region: [Mayenne]
+    url: https://archives.lamayenne.fr/
+  - region: [Mayotte]
+    url: https://www.mayotte.fr/le-conseil-departemental/institution/services-administratifs/archives
+  - region: [Meurthe-et-Moselle]
+    url: https://archives.meurthe-et-moselle.fr/
+  - region: [Meuse]
+    url: http://archives.meuse.fr/
+  - region: [Morbihan]
+    url: https://patrimoines-archives.morbihan.fr
+  - region: [Moselle]
+    url: http://www.archives57.com
+  - region: [Nièvre]
+    url: http://archives.nievre.fr
+  - region: [Nord]
+    url: https://archivesdepartementales.lenord.fr/
+  - region: [Oise]
+    url: http://archives.oise.fr
+  - region: [Orne]
+    url: https://archives.orne.fr/
+  - region: [Paris]
+    url: https://archives.paris.fr/
+  - region: [Pas-de-Calais]
+    url: http://www.archivespasdecalais.fr/
+  - region: [Puy-de-Dôme]
+    url: http://www.archivesdepartementales.puydedome.fr/
+  - region: [Pyrénées-Atlantiques]
+    url: http://archives.le64.fr/
+  - region: [Pyrénées-Orientales]
+    url: http://www.ledepartement66.fr/55-les-archives-departementales.htm
+  - region: [Rhône]
+    url: https://archives.rhone.fr/search/form/dde23a8f-cc71-4300-9805-bda67eec1ac0
+    search: "https://archives.rhone.fr/search/results?formUuid=dde23a8f-cc71-4300-9805-bda67eec1ac0&sort=date_asc&mode=list&0-controlledAccessGeographicName={TOWN}&2-date_begin={from}&2-date_end={to}"
+  - region: [Réunion]
+    url: http://www.cg974.fr/culture/archives-departementales
+  - region: [Sarthe]
+    url: http://www.archives.sarthe.com/
+  - region: [Savoie]
+    url: https://patrimoines.savoie.fr/
+  - region: [Saône-et-Loire]
+    url: http://www.archives71.fr
+  - region: [Seine-Maritime]
+    url: http://www.archivesdepartementales76.net
+  - region: [Seine-Saint-Denis]
+    url: https://archives.seinesaintdenis.fr/
+  - region: [Seine-et-Marne]
+    url: https://archives.seine-et-marne.fr/fr/etat-civil
+  - region: [Somme]
+    url: http://archives.somme.fr
+  - region: [Tarn]
+    url: https://archives.tarn.fr
+  - region: [Tarn-et-Garonne]
+    url: http://www.archives82.fr/
+  - region: [Territoire de Belfort]
+    url: https://archives.territoiredebelfort.fr/
+  - region: [Val-d'Oise]
+    url: http://archives.valdoise.fr/
+  - region: [Val-de-Marne]
+    url: http://archives.valdemarne.fr/
+  - region: [Var]
+    url: https://archives.var.fr
+  - region: [Vaucluse]
+    url: https://archives.vaucluse.fr
+  - region: [Vendée]
+    url: http://archives.vendee.fr
+  - region: [Vienne]
+    url: https://archives-deux-sevres-vienne.fr/
+  - region: [Vosges]
+    url: https://archives.vosges.fr/
+  - region: [Yonne]
+    url: https://archives.yonne.fr
+  - region: [Yvelines]
+    url: https://archives.yvelines.fr

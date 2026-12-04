@@ -34,3 +34,7 @@ records:
     goals: [death]
     from: 1796
     extends_by: 2
+# Parish and civil registers of the State Archives (an account is needed to see the images).
+archives:
+  - url: https://search.arch.be/
+    records: [civil_registration, church_registers, registration_index, population_registers]
