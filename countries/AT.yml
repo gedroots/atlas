@@ -1,0 +1,22 @@
+# Austria. Parish registers (Matriken) were the civil records from the Josephinian patent of
+# 1784; state civil registration (Standesamt) from 1 January 1939. Personenstandsgesetz 2013:
+# public after 100 years for births, 75 for marriages, 30 for deaths. Places are written
+# Gemeinde, Bezirk, Bundesland, Österreich. Minimum ages at marriage are left to the generic rules.
+format: 1
+code: AT
+name: Austria
+names: [Österreich, Autriche, Austria]
+records:
+  - type: civil_registration
+    local_name: Standesamt
+    goals: [birth, marriage, death, parents]
+    from: 1939
+    public_after: { birth: 100, marriage: 75, death: 30 }
+  - type: church_registers
+    local_name: Matriken / Kirchenbücher
+    goals: [birth, marriage, death, parents]
+# Parish registers of the Austrian dioceses on Matricula (checked 2026-12-10); the registers of
+# the Standesämter stay with each office.
+archives:
+  - url: https://data.matricula-online.eu/de/oesterreich/
+    records: [church_registers]

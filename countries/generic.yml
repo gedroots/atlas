@@ -3,9 +3,9 @@ format: 1
 code: generic
 name: Other countries
 # Countries without a file: a place naming one of them is not in the file's main country.
-names: [Canada, Luxembourg, Portugal, Polska, Pologne, Poland, Österreich, Autriche, Austria,
-  Россия, Russie, Russia, Ireland, Irlande, Danmark, Danemark, Denmark, Sverige, Suède, Sweden,
-  Norge, Norvège, Norway, Maroc, Morocco, Tunisie, Tunisia, Argentina, Argentine, Brasil, Brésil, Brazil]
+names: [Canada, Luxembourg, Portugal, Polska, Pologne, Poland, Россия, Russie, Russia, Ireland,
+  Irlande, Danmark, Danemark, Denmark, Sverige, Suède, Sweden, Norge, Norvège, Norway, Maroc,
+  Morocco, Tunisie, Tunisia, Argentina, Argentine, Brasil, Brésil, Brazil]
 marriage_age:
   - { male: 14, female: 12 }
 records:
