@@ -1,0 +1,50 @@
+# Czechia (Bohemia, Moravia, Czech Silesia). Parish registers (matriky) were the civil records from
+# 1784 until state civil registration on 1 January 1950. Act 301/2000 on registers: books go to
+# the regional archives 100 years after the last birth, 75 after the last marriage or death.
+# Places are written obec, okres, kraj, Česko. Minimum ages at marriage are left to the generic
+# rules.
+format: 1
+code: CZ
+name: Czechia
+names: [Česko, Česká republika, Tchéquie, République tchèque, Czechia, Czech Republic, Tschechien,
+  Čechy, Böhmen, Bohême, Bohemia, Morava, Mähren, Moravie, Moravia]
+records:
+  - type: civil_registration
+    local_name: matriky (státní)
+    goals: [birth, marriage, death, parents]
+    from: 1950
+    public_after: { birth: 100, marriage: 75, death: 75 }
+  - type: church_registers
+    local_name: matriky (církevní)
+    goals: [birth, marriage, death, parents]
+# The regional archives put the registers they hold online, by kraj (checked 2026-12-10).
+archives:
+  - region: [Hlavní město Praha, Praha, Prague, Prag]
+    url: https://digi.ahmp.cz/
+    records: [church_registers, civil_registration]
+  - region: [Středočeský kraj, Bohême-Centrale, Mittelböhmen, Central Bohemian Region]
+    url: https://ebadatelna.soapraha.cz/
+    records: [church_registers, civil_registration]
+  - region: [Jihočeský kraj, Bohême-du-Sud, Südböhmen, South Bohemian Region]
+    url: https://digi.ceskearchivy.cz/
+    records: [church_registers, civil_registration]
+  - region: [Plzeňský kraj, Région de Plzeň, Pilsner Region, Plzeň Region, Karlovarský kraj,
+      Région de Karlovy Vary, Karlsbader Region, Karlovy Vary Region]
+    url: https://www.portafontium.eu/
+    records: [church_registers, civil_registration]
+  - region: [Ústecký kraj, Région d’Ústí nad Labem, Région d'Ústí nad Labem, Aussiger Region,
+      Ústí nad Labem Region, Liberecký kraj, Région de Liberec, Reichenberger Region, Liberec Region]
+    url: https://digi.soalitomerice.cz/
+    records: [church_registers, civil_registration]
+  - region: [Královéhradecký kraj, Région de Hradec Králové, Königgrätzer Region, Hradec Králové Region,
+      Pardubický kraj, Région de Pardubice, Pardubitzer Region, Pardubice Region]
+    url: https://aron.vychodoceskearchivy.cz/
+    records: [church_registers, civil_registration]
+  - region: [Jihomoravský kraj, Moravie-du-Sud, Südmähren, South Moravian Region, Zlínský kraj,
+      Région de Zlín, Zliner Region, Zlín Region, Kraj Vysočina, Vysočina, Région de Vysočina]
+    url: https://www.actapublica.eu/
+    records: [church_registers, civil_registration]
+  - region: [Moravskoslezský kraj, Moravie-Silésie, Mährisch-Schlesische Region, Moravian-Silesian Region,
+      Olomoucký kraj, Région d’Olomouc, Région d'Olomouc, Olmützer Region, Olomouc Region]
+    url: https://www.archives.cz/web/digitalni_badatelna/
+    records: [church_registers, civil_registration]
